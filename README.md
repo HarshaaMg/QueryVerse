@@ -89,11 +89,9 @@ AI-Search-QA/
 ├── app.py
 ├── requirements.txt
 ├── .env
-│
-├── documents/
-├── temp/
-│
-└── assets/
+|── README.md
+├── output.png
+
 ```
 
 ---
@@ -103,8 +101,8 @@ AI-Search-QA/
 ### Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd AI-Search-QA
+git clone https://github.com/HarshaaMg/QueryVerse
+
 ```
 
 ### Create Virtual Environment

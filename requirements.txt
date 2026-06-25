@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+requests
+beautifulsoup4
+gitpython
+PyMuPDF
+docx2txt
+openpyxl
+pandas
+ebooklib
+python-pptx
+google-generativeai
